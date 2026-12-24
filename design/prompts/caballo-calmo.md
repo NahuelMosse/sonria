@@ -1,0 +1,3 @@
+# caballo-calmo
+
+The same cutout photograph of the same chestnut horse, edited in one thing only: the horse has stopped laughing. The mouth is closed, the upper lip is relaxed and down in its natural place covering the teeth and the nostrils' front, the lower lip rests against it, the chin whiskers stay. No tooth and no gum is visible. The eye is open and calm, looking at us sideways. Everything else stays exactly where it is, pixel for pixel: the skull, the white blaze, the ears, the mane, the neck, the size, the position in the 3:2 frame, the hard morning light from the upper left, the colour. PNG with genuine alpha transparency; everything outside the horse is transparent; no painted checkerboard, backdrop, floor or shadow.
