@@ -20,5 +20,13 @@ module.exports = [
     },
     rules,
   },
-  { files: ['app.js'], languageOptions: { ecmaVersion: 2022, sourceType: 'script', globals: browser }, rules },
+  {
+    files: ['apps/**/*.mjs'],
+    languageOptions: {
+      ecmaVersion: 2022, sourceType: 'module',
+      globals: { ...browser, ...node, getComputedStyle: 'readonly', innerHeight: 'readonly', MutationObserver: 'readonly' },
+    },
+    rules,
+  },
+  { files: ['assets/js/*.js'], languageOptions: { ecmaVersion: 2022, sourceType: 'script', globals: { ...browser, getComputedStyle: 'readonly', FormData: 'readonly', Option: 'readonly' } }, rules },
 ];

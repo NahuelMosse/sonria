@@ -1,0 +1,3 @@
+# caballo-medio
+
+The same cutout photograph of the same chestnut horse, edited in one thing only: the moment before the laugh. The upper lip is only half lifted, showing just the lower half of the same broad upper teeth and no gum, and only the tips of the lower teeth. The eye is half open. A second version, earlier still, shows only the lower quarter of the upper teeth. Everything else stays exactly where it is, pixel for pixel: the skull, the white blaze, the ears, the mane, the neck, the size, the position in the 3:2 frame, the hard morning light from the upper left, the colour. PNG with genuine alpha transparency; everything outside the horse is transparent; no painted checkerboard, backdrop, floor or shadow.

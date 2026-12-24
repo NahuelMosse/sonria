@@ -1,0 +1,3 @@
+# caballo-tres-cuartos
+
+The same cutout photograph of the same chestnut horse, edited in one thing only: a tenth of a second before the peak of the laugh. The upper lip is three quarters of the way up: most of the height of the same broad upper teeth shows, no gum, and the upper half of the lower teeth. A second version, just before the peak, has the lip resting on the gum line. Everything else stays exactly where it is, pixel for pixel: the skull, the white blaze, the eye, the ears, the mane, the neck, the size, the position in the 3:2 frame, the hard morning light from the upper left, the colour. PNG with genuine alpha transparency; everything outside the horse is transparent; no painted checkerboard, backdrop, floor or shadow.

@@ -2,359 +2,285 @@
 <html lang="es-AR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sonría · Dentistas en Caballito, Buenos Aires</title>
-  <meta name="description" content="Sonría es un consultorio odontológico de barrio en Caballito: dos odontólogas y un ortodoncista. Turnos por WhatsApp, guardia de lunes a sábado de 8 a 22 h.">
-  <script>document.documentElement.classList.add('js')</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sonría, consultorio odontológico en Caballito</title>
+  <meta name="description" content="Consultorio odontológico en Caballito, para grandes y chicos, con guardia por WhatsApp. Precios a la vista y turno por mensaje.">
+  <meta property="og:title" content="Sonría, consultorio odontológico en Caballito">
+  <meta property="og:description" content="Acá sí te miramos los dientes. Turnos y guardia por WhatsApp.">
+  <meta property="og:image" content="https://nahuelmosse.github.io/sonria/assets/brand/og.jpg">
+  <link rel="icon" href="assets/brand/favicon.svg">
+  <link rel="stylesheet" href="design/tokens.css">
+  <link rel="stylesheet" href="design/site.css">
+  <script src="assets/js/booking.js" defer></script>
+  <script src="assets/js/coverage.js" defer></script>
+  <script src="assets/js/hours.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Saltar al contenido</a>
 
-  <header class="bar">
-    <a class="wordmark" href="#top" aria-label="Sonría, inicio">Sonría</a>
-    <nav aria-label="Secciones">
-      <ul class="bar__links">
-        <li><a href="#tratamientos">Tratamientos</a></li>
-        <li><a href="#obras-sociales">Obras sociales</a></li>
-        <li><a href="#equipo">Equipo</a></li>
-        <li><a href="#como-llegar">Cómo llegar</a></li>
-      </ul>
-    </nav>
-    <a class="btn btn--accent btn--small" href="#turno" data-book>Pedir turno</a>
-  </header>
+<header class="top">
+  <a class="lockup" href="#inicio"><img src="assets/brand/sonria.svg" alt="Sonría, inicio" width="1950" height="500"></a>
+  <nav aria-label="Secciones">
+    <a class="link" href="#precios">Precios</a>
+    <a class="link" href="#cobertura">Obras sociales</a>
+    <a class="link wide" href="#equipo">Equipo</a>
+    <a class="link wide" href="#donde">Cómo llegar</a>
+  </nav>
+  <div class="gum">
+    <a class="tooth tooth--urgent" data-urgency target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%20dental.%20%C2%BFMe%20pueden%20ver%20hoy%3F">Urgencia</a>
+    <a class="tooth" href="#turno">Pedir turno</a>
+  </div>
+</header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <figure class="hero__picture" data-fade>
-        <div class="hero__frame">
-          <img class="is-on" src="assets/barrio-ingles-caballito-buenos-aires-argentina-2.jpg" width="1920" height="1080" fetchpriority="high" decoding="async" alt="Esquina del Barrio Inglés de Caballito: casas bajas, árboles altos y la vereda en sombra">
-          <img src="assets/jacaranda-mimosifolia-buenos-aires.jpg" width="1920" height="1440" decoding="async" alt="Un jacarandá en flor sobre una calle de Buenos Aires, contra el cielo azul">
-          <img src="assets/laguna-y-fuente-parque-centenario-buenos-aires.jpg" width="1920" height="823" decoding="async" alt="La laguna y la fuente del Parque Centenario, con árboles y edificios del barrio al fondo">
-        </div>
-        <figcaption class="hero__caption">Caballito, a la vuelta del consultorio</figcaption>
-      </figure>
+<nav class="bar" aria-label="Turnos y urgencias">
+  <a class="tooth tooth--urgent" data-urgency target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%20dental.%20%C2%BFMe%20pueden%20ver%20hoy%3F">Urgencia</a>
+  <a class="tooth" href="#turno">Pedir turno</a>
+</nav>
 
-      <div class="hero__card">
-        <aside class="urgent" aria-labelledby="urgent-title">
-          <div class="urgent__text">
-            <h2 id="urgent-title" class="urgent__title">¿Te duele o se te rompió un diente?</h2>
-            <p>Guardia de lunes a sábado, de 8 a 22&nbsp;h. Escribinos y te damos hora hoy.</p>
-          </div>
-          <a class="btn btn--accent" data-wa="urgent" href="https://wa.me/5491155550142?text=Hola%2C%20es%20una%20urgencia%3A%20" target="_blank" rel="noopener">Urgencia por WhatsApp</a>
-        </aside>
-
-        <div class="hero__body">
-          <h1 id="hero-title" class="display lines">
-            <span class="line"><span data-line>Dentistas de barrio,</span></span>
-            <span class="line"><span data-line>en Caballito</span></span>
-          </h1>
-          <p class="lead" data-load>Somos dos odontólogas y un ortodoncista a cuatro cuadras de Primera Junta. Atendemos a grandes y chicos, sin apuro y explicándote cada paso.</p>
-          <div class="hero__actions" data-load>
-            <a class="btn btn--cta" href="#turno" data-book>
-              <span class="btn__label">Pedir turno</span>
-              <svg class="btn__smile" viewBox="0 0 120 20" aria-hidden="true" focusable="false"><path d="M4 4 Q60 34 116 4" /></svg>
-            </a>
-            <a class="link" href="#tratamientos">Ver tratamientos y precios</a>
-          </div>
-        </div>
+<main>
+  <section id="inicio">
+    <h1><span>Acá sí</span> <span>te miramos</span> <span>los dientes.</span></h1>
+    <div class="intro">
+      <p>A caballo regalado no se le miran. A vos sí: limpieza, arreglos, ortodoncia y guardia en Caballito, para grandes y chicos.</p>
+      <div class="actions">
+        <a class="tooth" href="#turno">Pedir turno</a>
+        <a class="tooth tooth--urgent" data-urgency target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%20dental.%20%C2%BFMe%20pueden%20ver%20hoy%3F">Tengo una urgencia</a>
       </div>
-    </section>
-
-    <section class="treatments" id="tratamientos" aria-labelledby="treat-title">
-      <div class="list-head" data-reveal>
-        <h2 id="treat-title" class="head">Tratamientos</h2>
-        <p class="list-head__count">7 tratamientos, precios orientativos</p>
-      </div>
-      <ul class="menu">
-        <li class="item" data-reveal>
-          <span class="item__pic"><img src="assets/sonria-limpieza.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Limpieza y control</strong><span class="price">desde $&nbsp;38.000</span></p>
-            <p>Sacamos el sarro, pulimos y revisamos boca, encías y dientes.</p>
-            <p class="item__note">1 sesión de 40 minutos</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img src="assets/sonria-caries.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Arreglos de caries</strong><span class="price">desde $&nbsp;45.000</span></p>
-            <p>Limpiamos la caries y rellenamos con resina del color del diente.</p>
-            <p class="item__note">1 sesión por diente</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img class="pic--files" src="assets/sonria-endodoncia.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Endodoncia</strong><span class="price">desde $&nbsp;160.000</span></p>
-            <p>Tratamos el nervio para salvar el diente que duele, con anestesia.</p>
-            <p class="item__note">2 sesiones</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img class="pic--braces" src="assets/sonria-ortodoncia.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Ortodoncia</strong><span class="price">desde $&nbsp;95.000 por mes</span></p>
-            <p>Brackets o alineadores para acomodar los dientes, a cualquier edad.</p>
-            <p class="item__note">Un control por mes, de 18 a 24 meses</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img class="pic--implant" src="assets/sonria-implantes.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Implantes</strong><span class="price">desde $&nbsp;850.000</span></p>
-            <p>Reemplazamos un diente perdido con un implante de titanio y su corona.</p>
-            <p class="item__note">3 sesiones a lo largo de 4 meses</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img src="assets/sonria-blanqueamiento.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Blanqueamiento</strong><span class="price">desde $&nbsp;120.000</span></p>
-            <p>Aclaramos el tono de los dientes en el consultorio, con gel y luz.</p>
-            <p class="item__note">2 sesiones</p>
-          </div>
-        </li>
-        <li class="item" data-reveal>
-          <span class="item__pic"><img class="pic--kids" src="assets/sonria-odontopediatria.jpg" width="640" height="640" alt="" loading="lazy" decoding="async"></span>
-          <div class="item__text">
-            <p class="item__row"><strong>Odontopediatría</strong><span class="price">desde $&nbsp;30.000</span></p>
-            <p>La visita de los chicos, desde el primer diente, jugando y sin apuro.</p>
-            <p class="item__note">1 sesión de 30 minutos</p>
-          </div>
-        </li>
-      </ul>
-      <p class="fine" data-reveal>Los precios son de referencia en pesos y se confirman en la primera consulta. Con tarjeta de crédito, hasta 6 cuotas.</p>
-    </section>
-
-    <section class="calm" aria-labelledby="calm-title">
-      <h2 id="calm-title" class="sr-only">Sin miedo</h2>
-      <p class="statement" data-reveal>Te mostramos cada instrumento <span class="slot"><img class="pic--instruments" src="assets/sonria-instrumentos.jpg" width="900" height="1350" alt="" loading="lazy" decoding="async"></span> antes de usarlo y paramos cuando levantás la mano. Los chicos se llevan su cepillo <span class="slot"><img src="assets/sonria-cepillos.jpg" width="1200" height="800" alt="" loading="lazy" decoding="async"></span> de regalo.</p>
-      <div class="calm__aside" data-reveal>
-        <p>¿Le tenés miedo al dentista? Avisanos al pedir el turno: la primera consulta es para charlar y mirar, sin torno.</p>
-        <a class="btn btn--cta" href="#turno" data-book>
-          <span class="btn__label">Pedir turno</span>
-          <svg class="btn__smile" viewBox="0 0 120 20" aria-hidden="true" focusable="false"><path d="M4 4 Q60 34 116 4" /></svg>
-        </a>
-      </div>
-    </section>
-
-    <section class="insurers" id="obras-sociales" aria-labelledby="ins-title">
-      <div class="insurers__inner">
-        <div class="list-head" data-reveal>
-          <h2 id="ins-title" class="head">Obras sociales y prepagas</h2>
-          <p class="list-head__count"><span data-count>14</span> con convenio</p>
-        </div>
-
-        <div class="finder" data-reveal>
-          <label class="finder__label" for="ins-q">¿Cuál tenés?</label>
-          <input class="finder__input input" id="ins-q" type="search" autocomplete="off" spellcheck="false" placeholder="Escribí tu obra social o prepaga" aria-describedby="ins-verdict">
-          <p class="verdict" id="ins-verdict" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="plans">
-          <div class="plans__group" data-reveal>
-            <h3 class="plans__title">Prepagas <span data-group-count="prepaga">8</span></h3>
-            <ul class="plans__list" data-group="prepaga"></ul>
-          </div>
-          <div class="plans__group" data-reveal>
-            <h3 class="plans__title">Obras sociales <span data-group-count="obra">6</span></h3>
-            <ul class="plans__list" data-group="obra"></ul>
-          </div>
-        </div>
-        <p class="plans__private" data-reveal>¿No está en la lista? Te atendemos como particular: la consulta sale $&nbsp;25.000 y te damos factura para pedir el reintegro.</p>
-      </div>
-    </section>
-
-    <section class="team" id="equipo" aria-labelledby="team-title">
-      <div class="team__panel">
-        <div class="team__left">
-          <h2 id="team-title" class="team__title" data-reveal>Quiénes te van a atender</h2>
-          <figure class="team__picture" data-reveal>
-            <img src="assets/sonria-consultorio.jpg" width="1440" height="960" alt="El consultorio: el sillón verde agua, la mesada de madera clara y la ventana a la calle" loading="lazy" decoding="async">
-          </figure>
-        </div>
-        <div class="team__right">
-          <article class="person" data-reveal>
-            <h3>Dra. Lucía Ferraro</h3>
-            <p class="person__role">Odontóloga general y odontopediatra · M.N. 31.482</p>
-            <p>Atiende a los chicos desde el primer diente y a sus familias. Les explica todo con el espejo en la mano.</p>
-          </article>
-          <article class="person" data-reveal>
-            <h3>Dra. Valeria Sosa</h3>
-            <p class="person__role">Odontóloga, implantes y estética · M.N. 28.915</p>
-            <p>Hace los arreglos, las endodoncias, los implantes y los blanqueamientos. Y la mayoría de las guardias.</p>
-          </article>
-          <article class="person" data-reveal>
-            <h3>Dr. Martín Iturralde</h3>
-            <p class="person__role">Ortodoncista · M.N. 24.307</p>
-            <p>Brackets y alineadores para chicos y grandes. Atiende martes, jueves y sábados por la mañana.</p>
-          </article>
-          <a class="btn btn--accent" href="#turno" data-book data-reveal>Pedir turno con el equipo</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="booking" id="turno" aria-labelledby="book-title">
-      <div class="coupon">
-        <div class="coupon__stub">
-          <h2 id="book-title" class="coupon__title" tabindex="-1">Pedí tu turno</h2>
-          <p>Elegís en cuatro pasos y al final se abre WhatsApp con el mensaje listo. Te confirmamos en el día.</p>
-          <dl class="stub">
-            <div><dt>Tratamiento</dt><dd data-stub="treatment">Sin elegir</dd></div>
-            <div><dt>Profesional</dt><dd data-stub="pro">Sin elegir</dd></div>
-            <div><dt>Día y franja</dt><dd data-stub="when">Sin elegir</dd></div>
-          </dl>
-        </div>
-
-        <form class="steps" id="booking" novalidate>
-          <span class="sr-only" id="steps-label">Pasos del turno</span>
-          <ol class="steps__track" aria-labelledby="steps-label">
-            <li data-track="0" aria-current="step">Tratamiento</li>
-            <li data-track="1">Profesional</li>
-            <li data-track="2">Día y franja</li>
-            <li data-track="3">Tus datos</li>
-          </ol>
-
-          <div class="steps__stage">
-            <fieldset class="step is-current" data-step="0" aria-describedby="err-treatment">
-              <legend class="step__title" tabindex="-1">¿Qué necesitás?</legend>
-              <div class="choices" data-choices="treatment"></div>
-              <p class="error" role="alert" id="err-treatment" data-error="treatment"></p>
-            </fieldset>
-
-            <fieldset class="step" data-step="1" aria-describedby="err-pro" hidden>
-              <legend class="step__title" tabindex="-1">¿Con quién?</legend>
-              <div class="choices" data-choices="pro"></div>
-              <p class="error" role="alert" id="err-pro" data-error="pro"></p>
-            </fieldset>
-
-            <fieldset class="step" data-step="2" hidden>
-              <legend class="step__title" tabindex="-1">¿Qué día y en qué franja?</legend>
-              <div class="days" role="radiogroup" aria-label="Día" aria-describedby="err-day" data-choices="day"></div>
-              <p class="error" role="alert" id="err-day" data-error="day"></p>
-              <div class="choices choices--band" role="radiogroup" aria-label="Franja" aria-describedby="err-band" data-choices="band"></div>
-              <p class="error" role="alert" id="err-band" data-error="band"></p>
-            </fieldset>
-
-            <fieldset class="step" data-step="3" hidden>
-              <legend class="step__title" tabindex="-1">Tus datos</legend>
-              <div class="field">
-                <label for="f-name">Nombre y apellido</label>
-                <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="60" aria-describedby="err-name">
-                <p class="error" role="alert" id="err-name" data-error="name"></p>
-              </div>
-              <div class="field">
-                <label for="f-phone">Celular</label>
-                <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="11 5555 0142" aria-describedby="hint-phone err-phone">
-                <p class="hint" id="hint-phone">Con código de área, sin el 0 ni el 15.</p>
-                <p class="error" role="alert" id="err-phone" data-error="phone"></p>
-              </div>
-              <div class="field">
-                <label for="f-plan">Obra social o prepaga <span class="optional">(si tenés)</span></label>
-                <input class="input" id="f-plan" name="plan" type="text" autocomplete="off" maxlength="60">
-              </div>
-              <div class="field">
-                <label for="f-note">¿Algo que quieras contarnos? <span class="optional">(opcional)</span></label>
-                <textarea class="input" id="f-note" name="note" rows="3" maxlength="300" aria-describedby="hint-note err-note"></textarea>
-                <p class="hint" id="hint-note"><span data-note-count>0</span> de 300 caracteres</p>
-                <p class="error" role="alert" id="err-note" data-error="note"></p>
-              </div>
-            </fieldset>
-
-            <section class="step step--summary" data-step="4" aria-labelledby="sum-title" hidden>
-              <h3 class="step__title" id="sum-title" tabindex="-1">Revisá y mandalo</h3>
-              <dl class="summary" data-summary></dl>
-              <a class="btn btn--ink" data-wa="booking" href="https://wa.me/5491155550142" target="_blank" rel="noopener">Enviar por WhatsApp</a>
-              <p class="hint">Se abre WhatsApp con este mensaje. No guardamos tus datos en ningún lado.</p>
-            </section>
-          </div>
-
-          <div class="steps__nav">
-            <button class="btn btn--ghost" type="button" data-back hidden>Volver</button>
-            <button class="btn btn--ink" type="submit" data-next>Seguir</button>
-          </div>
-        </form>
-      </div>
-    </section>
-
-    <section class="visit" id="como-llegar" aria-labelledby="visit-title">
-      <h2 id="visit-title" class="row row--title" data-reveal>Cómo llegar</h2>
-      <p class="row" data-reveal><a href="https://www.openstreetmap.org/search?query=Rosario%20680%2C%20Caballito%2C%20Buenos%20Aires" target="_blank" rel="noopener">Rosario 680, 1.º&nbsp;B</a><span class="row__pic"><img src="assets/plaza-primera-junta-6.jpg" width="1920" height="1440" alt="La plaza Primera Junta, a cuatro cuadras" loading="lazy" decoding="async"></span></p>
-      <p class="row" data-reveal>Caballito, C1424 CABA</p>
-      <p class="row" data-reveal><span>Lun a vie 8 a 20&nbsp;h</span> <span>Sáb 8 a 13&nbsp;h</span></p>
-      <p class="row" data-reveal>Subte A: Primera Junta y Acoyte</p>
-      <p class="row" data-reveal>Colectivos 1, 2, 25, 26, 52, 84, 86 y 132</p>
-      <p class="row row--go" data-reveal>¿Venís? <a class="round" href="#turno" data-book aria-label="Pedir turno"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></p>
-    </section>
-
-    <section class="faq" id="preguntas" aria-labelledby="faq-title">
-      <h2 id="faq-title" class="faq__title head" data-reveal>Preguntas frecuentes</h2>
-      <div class="faq__list">
-        <details name="faq" data-reveal>
-          <summary>Me da mucho miedo ir al dentista. ¿Qué hago?</summary>
-          <p>Contanos cuando pidas el turno. La primera vez solo charlamos y miramos, sin torno. Te explicamos cada paso antes de hacerlo y paramos cuando levantás la mano.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>¿Desde qué edad atienden a los chicos?</summary>
-          <p>Desde el primer diente. Conviene una primera visita cerca del año, para que conozcan el consultorio jugando.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>¿Qué cuenta como urgencia?</summary>
-          <p>Un dolor que no te deja dormir, un diente roto o flojo por un golpe, una hinchazón en la cara o un sangrado que no para. Escribinos al WhatsApp de guardia, de lunes a sábado de 8 a 22&nbsp;h.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>¿Cuándo me confirman el turno?</summary>
-          <p>El mismo día hábil, por WhatsApp. Si la franja que elegiste está llena, te proponemos la más cercana.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>¿Qué traigo a la primera consulta?</summary>
-          <p>DNI, la credencial de tu obra social o prepaga y, si tenés, radiografías o estudios anteriores.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>Si no tengo obra social, ¿cómo pago?</summary>
-          <p>En efectivo, con transferencia o con tarjeta. Con tarjeta de crédito, hasta 6 cuotas. Siempre te damos factura.</p>
-        </details>
-        <details name="faq" data-reveal>
-          <summary>¿Se puede llegar sin subir escaleras?</summary>
-          <p>Sí. Estamos en un primer piso con ascensor y la entrada del edificio no tiene escalones.</p>
-        </details>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot" aria-labelledby="foot-title">
-    <h2 id="foot-title" class="mark">
-      <span aria-hidden="true">S</span><span aria-hidden="true">o</span><span aria-hidden="true">n</span><span aria-hidden="true">r</span><span aria-hidden="true">í</span><span aria-hidden="true">a</span><b class="sr-only">Sonría</b>
-    </h2>
-    <div class="foot__cols">
-      <ul>
-        <li><a href="#tratamientos">Tratamientos</a></li>
-        <li><a href="#obras-sociales">Obras sociales</a></li>
-        <li><a href="#equipo">Equipo</a></li>
-        <li><a href="#turno">Pedir turno</a></li>
-      </ul>
-      <ul>
-        <li><a href="#como-llegar">Cómo llegar</a></li>
-        <li><a href="#preguntas">Preguntas frecuentes</a></li>
-        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-      </ul>
-      <address class="foot__contact">
-        <p>Rosario 680, 1.º B, Caballito</p>
-        <p>WhatsApp <a href="https://wa.me/5491155550142" target="_blank" rel="noopener">11 5555-0142</a></p>
-        <p>Directora médica: Dra. Valeria Sosa, M.N. 28.915</p>
-      </address>
     </div>
-    <p class="credits">Fotos de Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Barrio_Ingl%C3%A9s,_Caballito,_Buenos_Aires,_Argentina_(2).jpg">«Barrio Inglés, Caballito»</a> de OneEuropeanHeart, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia,_Buenos_Aires.jpg">«Jacaranda mimosifolia, Buenos Aires»</a> de Raf24, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Laguna_y_fuente_Parque_Centenario,_Buenos_Aires.jpg">«Laguna y fuente Parque Centenario»</a> de Roberto Fiadone, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Plaza_Primera_Junta_(6).jpg">«Plaza Primera Junta (6)»</a> de JonySniuk, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Las fotos de tratamientos, instrumentos y consultorio son ilustrativas, generadas con IA.</p>
-    <div class="foot__last">
-      <p>© 2026 Sonría, consultorio odontológico</p>
-      <a class="btn btn--accent btn--small" data-wa="plain" href="https://wa.me/5491155550142" target="_blank" rel="noopener">Escribinos</a>
+    <div class="stall">
+    <button class="horse" type="button" data-horse data-frame="6" aria-label="Hacer reír al caballo">
+      <img class="still" src="assets/img/caballo.webp" alt="" width="1400" height="933">
+      <img class="frame" data-n="0" src="assets/img/caballo-0.webp" alt="">
+      <img class="frame" data-n="1" src="assets/img/caballo-1.webp" alt="">
+      <img class="frame" data-n="2" src="assets/img/caballo-2.webp" alt="">
+      <img class="frame" data-n="3" src="assets/img/caballo-3.webp" alt="">
+      <img class="frame" data-n="4" src="assets/img/caballo-4.webp" alt="">
+      <img class="frame" data-n="5" src="assets/img/caballo-5.webp" alt="">
+      <img class="frame" data-n="6" src="assets/img/caballo-6.webp" alt="">
+    </button>
     </div>
-  </footer>
+    <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('[data-horse]').dataset.frame = 0;</script>
+  </section>
 
-  <script src="app.js" defer></script>
+  <section id="urgencia">
+    <div class="on-call">
+      <h2>¿Te duele ahora?</h2>
+      <p>Mandanos un mensaje por la guardia, de lunes a sábado de 8 a 22. Te damos hora en el día.</p>
+      <div class="live">
+        <span class="regalado" data-regalado data-mood="calm"></span>
+        <p data-urgency-status role="status"></p>
+      </div>
+      <p>Si te cuesta respirar o tragar, no nos escribas: llamá al <a class="link" href="tel:107">107&nbsp;(SAME)</a>.</p>
+    </div>
+    <ul class="signs">
+      <li><a data-urgency data-sign target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%3A%20no%20puedo%20dormir%20del%20dolor.%20%C2%BFMe%20pueden%20ver%20hoy%3F"><span>No puedo dormir del dolor</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M0 12H36M25 2L36 12L25 22"/></svg></a></li>
+      <li><a data-urgency data-sign target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%3A%20se%20me%20rompi%C3%B3%20o%20afloj%C3%B3%20un%20diente%20de%20un%20golpe.%20%C2%BFMe%20pueden%20ver%20hoy%3F"><span>Se me rompió o aflojó un diente de un golpe</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M0 12H36M25 2L36 12L25 22"/></svg></a></li>
+      <li><a data-urgency data-sign target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%3A%20tengo%20la%20cara%20hinchada.%20%C2%BFMe%20pueden%20ver%20hoy%3F"><span>Tengo la cara hinchada</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M0 12H36M25 2L36 12L25 22"/></svg></a></li>
+      <li><a data-urgency data-sign target="_blank" rel="noopener" href="https://wa.me/5491155550142?text=Hola%2C%20tengo%20una%20urgencia%3A%20me%20sangra%20y%20no%20para.%20%C2%BFMe%20pueden%20ver%20hoy%3F"><span>Me sangra y no para</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M0 12H36M25 2L36 12L25 22"/></svg></a></li>
+    </ul>
+  </section>
+
+  <section id="precios">
+    <div class="head">
+      <h2>Regalado es el caballo.<br>Los precios son estos.</h2>
+      <p>Cada precio es desde: el tuyo te lo confirmamos en la primera consulta. Con tarjeta de crédito, hasta 6 cuotas.</p>
+    </div>
+    <div class="table">
+      <ul class="prices">
+        <li data-treatment="limpieza">
+          <h3><button type="button" aria-expanded="true" aria-controls="p-limpieza"><span>Limpieza y control</span> <span class="price"><small>desde</small> $ 38.000</span></button></h3>
+          <div class="panel" id="p-limpieza"><div>
+            <p>Una sesión de 40 minutos, con la Dra. Lucía Ferraro.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para limpieza y control">Pedir turno</button>
+            <img src="assets/img/t-limpieza.webp" alt="Espejo y sonda de dentista" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="caries">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-caries"><span>Arreglo de caries</span> <span class="price"><small>desde</small> $ 45.000</span></button></h3>
+          <div class="panel" id="p-caries"><div>
+            <p>Una sesión por diente, con la Dra. Valeria Sosa.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para arreglo de caries">Pedir turno</button>
+            <img src="assets/img/t-caries.webp" alt="Muela con caries y espátula" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="endodoncia">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-endodoncia"><span>Endodoncia</span> <span class="price"><small>desde</small> $ 160.000</span></button></h3>
+          <div class="panel" id="p-endodoncia"><div>
+            <p>Dos sesiones, con la Dra. Valeria Sosa.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para endodoncia">Pedir turno</button>
+            <img src="assets/img/t-endodoncia.webp" alt="Limas de colores en una esponja" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="ortodoncia">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-ortodoncia"><span>Ortodoncia</span> <span class="price"><small>desde</small> $ 95.000 <small>por mes</small></span></button></h3>
+          <div class="panel" id="p-ortodoncia"><div>
+            <p>Brackets o alineadores, con el Dr. Martín Iturralde. Un control por mes, de 18 a 24 meses.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para ortodoncia">Pedir turno</button>
+            <img src="assets/img/t-ortodoncia.webp" alt="Modelo con brackets y alineador" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="implantes">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-implantes"><span>Implantes</span> <span class="price"><small>desde</small> $ 850.000</span></button></h3>
+          <div class="panel" id="p-implantes"><div>
+            <p>Tres sesiones a lo largo de 4 meses, con la Dra. Valeria Sosa.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para implantes">Pedir turno</button>
+            <img src="assets/img/t-implantes.webp" alt="Tornillo de implante y corona" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="blanqueamiento">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-blanqueamiento"><span>Blanqueamiento</span> <span class="price"><small>desde</small> $ 120.000</span></button></h3>
+          <div class="panel" id="p-blanqueamiento"><div>
+            <p>Dos sesiones, con la Dra. Valeria Sosa.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para blanqueamiento">Pedir turno</button>
+            <img src="assets/img/t-blanqueamiento.webp" alt="Muestrario de tonos de diente" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="odontopediatria">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-odontopediatria"><span>Odontopediatría</span> <span class="price"><small>desde</small> $ 30.000</span></button></h3>
+          <div class="panel" id="p-odontopediatria"><div>
+            <p>Una sesión de 30 minutos, desde el primer diente, con la Dra. Lucía Ferraro.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para odontopediatría">Pedir turno</button>
+            <img src="assets/img/t-odontopediatria.webp" alt="Cepillo y muela en cajita" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+        <li data-treatment="consulta">
+          <h3><button type="button" aria-expanded="false" aria-controls="p-consulta"><span>Consulta particular</span> <span class="price">$ 25.000</span></button></h3>
+          <div class="panel" id="p-consulta"><div>
+            <p>Con factura para pedir el reintegro. Te atiende la Dra. Lucía Ferraro o la Dra. Valeria Sosa.</p>
+            <button class="tooth" type="button" data-book aria-label="Pedir turno para consulta particular">Pedir turno</button>
+            <img src="assets/img/t-consulta.webp" alt="Radiografía y espejo de dentista" loading="lazy" width="627" height="627">
+          </div></div>
+        </li>
+      </ul>
+      <div class="stage" data-stage>
+        <img data-object src="assets/img/t-limpieza.webp" alt="Espejo y sonda de dentista" width="627" height="627">
+      </div>
+    </div>
+  </section>
+
+  <section id="cobertura">
+    <div class="search">
+      <h2>¿Atienden mi obra social?</h2>
+      <label for="insurer-search">Tu obra social o prepaga</label>
+      <input id="insurer-search" type="search" placeholder="Escribila acá" autocomplete="off" spellcheck="false">
+      <div class="answer" data-coverage-answer aria-live="polite">
+        <p>Escribila como la conozcas: Galeno, OSDE 210, petroleros.</p>
+      </div>
+      <p class="list"><b>Prepagas</b> <span data-insurer="OSDE">OSDE</span> (210, 310, 410, 450 y 510), <span data-insurer="Swiss Medical">Swiss Medical</span>, <span data-insurer="Galeno">Galeno</span>, <span data-insurer="Medifé">Medifé</span>, <span data-insurer="Omint">Omint</span>, <span data-insurer="Sancor Salud">Sancor Salud</span>, <span data-insurer="Prevención Salud">Prevención Salud</span>, <span data-insurer="Hominis">Hominis</span>.</p>
+      <p class="list"><b>Obras sociales</b> <span data-insurer="OSECAC">OSECAC</span> (empleados de comercio), <span data-insurer="Unión Personal">Unión Personal</span>, <span data-insurer="OSDEPYM">OSDEPYM</span>, <span data-insurer="Luis Pasteur">Luis Pasteur</span>, <span data-insurer="OSPE">OSPE</span> (petroleros), <span data-insurer="ObSBA">ObSBA</span> (Ciudad de Buenos Aires).</p>
+    </div>
+    <span class="regalado" data-regalado data-mood="calm"></span>
+  </section>
+
+  <section id="miedo">
+    <img class="photo" src="assets/img/mano.webp" alt="Una persona en el sillón levanta la mano y el dentista se detiene" width="1536" height="1024">
+    <h2>Levantás la mano y paramos.</h2>
+    <div class="row">
+      <p>Si venís con miedo, avisanos cuando pedís el turno. La primera vez es para charlar y mirar, sin torno. Después te explicamos cada paso.</p>
+      <a class="link" href="#turno" data-fear>Pedir turno y avisar</a>
+    </div>
+  </section>
+
+  <section id="chicos">
+    <img class="photo" src="assets/img/calesita.webp" alt="Una nena le cepilla los dientes a un caballo de calesita">
+    <div class="words">
+      <h2>El único regalo es el cepillo.</h2>
+      <p>Los chicos vienen desde el primer diente; la primera visita, cerca del año. Son 30 minutos, desde $ 30.000, y se llevan su cepillo.</p>
+      <button class="tooth" type="button" data-book="odontopediatria">Pedir turno para un chico</button>
+    </div>
+  </section>
+
+  <section id="equipo">
+    <figure>
+      <img class="photo" src="assets/img/ambos.webp" alt="Tres ambos verdes con el caballo bordado, colgados de un perchero" width="1536" height="1024">
+      <ul class="team">
+        <li>
+          <span class="portrait" aria-hidden="true"></span>
+          <div><h3>Dra. Lucía Ferraro</h3><p>Odontóloga general y odontopediatra</p><p>M.N. 31.482</p></div>
+        </li>
+        <li>
+          <span class="portrait" aria-hidden="true"></span>
+          <div><h3>Dra. Valeria Sosa</h3><p>Odontóloga, implantes y estética</p><p>M.N. 28.915</p><p>Directora médica y a cargo de la mayoría de las guardias</p></div>
+        </li>
+        <li>
+          <span class="portrait" aria-hidden="true"></span>
+          <div><h3>Dr. Martín Iturralde</h3><p>Ortodoncista</p><p>M.N. 24.307</p><p>Martes, jueves y sábados a la mañana</p></div>
+        </li>
+      </ul>
+    </figure>
+    <div class="words">
+      <h2>Quiénes te miran los dientes</h2>
+      <p>Tres personas con nombre y matrícula. Pedí el turno con quien quieras o decinos qué te pasa y te decimos con quién.</p>
+    </div>
+  </section>
+
+  <section id="turno">
+    <div class="head">
+      <h2>Pedí turno</h2>
+      <p>Completá los espacios y mandalo. Te confirmamos el mismo día hábil. Este sitio no guarda nada de lo que escribís.</p>
+    </div>
+    <form class="bubble" novalidate>
+      <p class="sentence">
+        Hola, soy
+        <span class="blank"><input type="text" name="name" aria-label="Tu nombre" autocomplete="name" placeholder="tu nombre" aria-describedby="error-name"><span data-error="name" id="error-name" hidden></span></span>.
+        Quiero un turno para
+        <span class="blank pick"><select name="treatment" aria-label="Tratamiento"></select></span>
+        con
+        <span class="blank pick"><select name="professional" aria-label="Profesional"></select></span>,
+        <span class="blank pick"><select name="day" aria-label="Día"></select></span>
+        <span class="blank pick"><select name="time" aria-label="Momento del día"></select></span>.
+        <span class="blank pick"><select name="insurer" aria-label="Cobertura"></select></span>.
+        Mi celular es
+        <span class="blank"><input name="phone" aria-label="Tu celular" type="tel" inputmode="tel" autocomplete="tel" placeholder="tu número" aria-describedby="error-phone"><span data-error="phone" id="error-phone" hidden></span></span>.
+        <label class="fear"><input type="checkbox" name="fear"> Me da miedo el dentista.</label>
+      </p>
+      <div class="send">
+        <span class="regalado" data-regalado data-mood="calm"></span>
+        <button class="tooth" type="submit">Mandar por WhatsApp</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="donde">
+    <h2>Rosario 680, <span>1.º B</span></h2>
+    <div class="facts">
+      <p>En Caballito, a cuatro cuadras de Primera Junta. Primer piso con ascensor y entrada sin escalones.</p>
+      <p><b>Lunes a viernes de 8 a 20.<br>Sábados de 8 a 13.</b><br>Guardia por WhatsApp, lunes a sábado de 8 a 22.</p>
+      <p>Subte A, Primera Junta o Acoyte.<br>Colectivos 1, 2, 25, 26, 52, 84, 86 y 132.</p>
+      <a class="tooth" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rosario%20680%2C%20Caballito%2C%20Buenos%20Aires">Cómo llegar</a>
+    </div>
+    <img class="photo" src="assets/img/cartel.webp" alt="Cartel rosa de Sonría sobre la puerta verde del edificio" width="1400" height="933">
+  </section>
+
+  <section id="preguntas">
+    <img class="photo" src="assets/img/veleta.webp" alt="Veleta de hierro con la cabeza del caballo sobre un balcón">
+    <div class="words">
+      <h2>Lo que nos preguntan</h2>
+      <details name="preguntas" open><summary><span>¿Por qué un caballo?</span></summary><p>El barrio se llama Caballito por el caballo de una veleta que había en una pulpería de Rivadavia. El nuestro se llama Regalado y, a él también, le miramos los dientes.</p></details>
+      <details name="preguntas"><summary><span>¿Qué llevo la primera vez?</span></summary><p>DNI, la credencial de tu cobertura y, si tenés, radiografías o estudios.</p></details>
+      <details name="preguntas"><summary><span>¿Cómo se paga?</span></summary><p>Con efectivo, transferencia o tarjeta. Con crédito, hasta 6 cuotas.</p></details>
+      <details name="preguntas"><summary><span>¿Cuándo me confirman el turno?</span></summary><p>El mismo día hábil, por WhatsApp.</p></details>
+      <details name="preguntas"><summary><span>¿Qué es una urgencia?</span></summary><p>Un dolor que no te deja dormir, un diente roto o flojo por un golpe, la cara hinchada o un sangrado que no para.</p></details>
+      <details name="preguntas"><summary><span>¿Desde qué edad atienden chicos?</span></summary><p>Desde el primer diente. La primera visita conviene cerca del año.</p></details>
+      <details name="preguntas"><summary><span>¿Y si me da miedo?</span></summary><p>Avisanos al pedir el turno. La primera vez charlamos y miramos, sin torno, y si levantás la mano paramos.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-row">
+    <span>Rosario 680, 1.º B, Caballito, C1424 CABA</span>
+    <a class="link" href="https://wa.me/5491155550142" target="_blank" rel="noopener">+54&nbsp;9&nbsp;11&nbsp;5555-0142</a>
+    <a class="link" href="#precios">Precios</a>
+    <a class="link" href="#cobertura">Obras sociales</a>
+    <a class="link" href="#equipo">Equipo</a>
+    <a class="link" href="design/marca/index.html">La marca</a>
+  </div>
+  <p>Sonría es un consultorio de ficción, hecho como pieza de portfolio: el equipo, los precios y los teléfonos son datos de ejemplo.</p>
+  <img class="giant" src="assets/brand/sonria-diente.svg" alt="" width="1950" height="500">
+</footer>
+
+<template id="regalado"><svg viewBox="0 0 514 494" aria-hidden="true" focusable="false"><path d="M176 150 C146 156 122 164 98 176 L74 236 L112 233 L98 268 L58 281 L36 344 L74 341 L62 374 L22 387 L4 440 L46 437 C42 456 40 474 40 494 L362 494 C326 456 304 414 296 352 L300 200 Z"/><g class="head"><path d="M196 6 C174 44 160 92 174 150 C152 186 150 232 164 272 C184 326 232 358 286 358 C346 358 392 324 408 270 C432 280 456 278 472 268 C488 257 493 240 489 219 C503 213 511 202 509 186 L496 92 C491 68 464 56 436 67 C412 77 392 104 350 118 C350 106 346 96 338 87 C348 86 356 88 364 92 C350 66 322 56 288 62 C284 40 274 20 258 6 C246 26 240 48 238 74 C230 48 216 24 196 6 Z"/><path class="hole" d="M478 98 A14 14 0 1 1 450 98 A14 14 0 1 1 478 98 Z"/><path class="hole eye-laugh" d="M222 196 C218 166 235 146 262 145 C287 144 303 158 306 182 C278 164 248 168 222 196 Z"/><path class="hole eye-asleep" d="M216 168 C232 190 282 196 308 168 L314 178 C290 214 228 210 208 180 Z"/><g class="eye-open"><path class="hole" d="M218 186 C228 158 252 144 276 150 C294 155 304 168 307 184 C286 200 246 204 218 186 Z"/><path d="M283 173 A17 17 0 1 1 249 173 A17 17 0 1 1 283 173 Z"/></g><path class="hole slit" d="M362 232 C398 230 440 220 492 194 L496 203 C444 232 400 242 364 244 Z"/><path class="teeth" d="M364 176 L404 161 L413 217 C400 224 388 228 374 230 ZM415 156 L450 139 L459 198 C448 205 437 210 424 213 ZM461 133 L487 118 L494 176 C492 185 483 191 470 194 Z"/></g></svg></template>
+
 </body>
 </html>
